@@ -51,6 +51,7 @@ Mostro es un protocolo abierto: las órdenes, los intercambios, las disputas y l
 ## Librerías
 
 - [mostro-core](https://github.com/MostroP2P/mostro-core) es el crate de Rust con los tipos comunes que comparten Mostro y sus clientes.
+- [mostro-ts-client](https://github.com/4xvgal/mostro-ts-client) es una librería cliente de Mostro en TypeScript que funciona en Node y en el navegador, con libro de órdenes, trades, chat, disputas, restauración de sesión y bindings para React.
 - [dart-nip44](https://github.com/MostroP2P/dart-nip44) es una implementación en Dart del cifrado NIP-44 (fork).
 
 ## Disputas y administración
