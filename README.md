@@ -51,6 +51,7 @@ Mostro is an open protocol: orders, trades, disputes and ratings are Nostr event
 ## Libraries
 
 - [mostro-core](https://github.com/MostroP2P/mostro-core) is the Rust crate with the common types shared by Mostro and its clients.
+- [mostro-ts-client](https://github.com/4xvgal/mostro-ts-client) is a TypeScript client library for Mostro that runs in Node and the browser, with order book, trades, chat, disputes, session restore and React bindings.
 - [dart-nip44](https://github.com/MostroP2P/dart-nip44) is a Dart implementation of NIP-44 encryption (fork).
 
 ## Disputes and administration
