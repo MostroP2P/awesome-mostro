@@ -66,6 +66,7 @@ Mostro es un protocolo abierto: las órdenes, los intercambios, las disputas y l
 - [Mostromancer](https://github.com/MostroP2P/mostromancer) es un asistente web que configura un nodo Mostro y genera un instalador con Docker, opcionalmente con LND, Bitcoin Core y Lightning Terminal. Funciona por completo en el navegador.
 - [mostro-push-server](https://github.com/MostroP2P/mostro-push-server) es el servidor de notificaciones push de la app móvil de Mostro.
 - [scripts-mostro](https://github.com/21Mill/scripts-mostro) es un conjunto de scripts de gestión, monitorización y automatización para un nodo Mostro: actualizaciones verificadas y rollbacks, instantáneas de solo lectura de la base de datos, contabilidad y bots de Telegram y Nostr que publican ofertas.
+- [Pregonero](https://github.com/MostroP2P/pregonero) publica las órdenes de nodos Mostro en canales de Telegram y borra cada mensaje cuando su orden se toma, se cancela o expira. Los administradores de canales lo configuran desde Telegram con el bot público [@mostropregonerobot](https://t.me/mostropregonerobot), o montan el suyo.
 
 ## Estadísticas y monitorización
 
