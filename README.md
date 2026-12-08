@@ -67,6 +67,7 @@ Mostro is an open protocol: orders, trades, disputes and ratings are Nostr event
 - [mostro-push-server](https://github.com/MostroP2P/mostro-push-server) is the push notification server for the Mostro mobile app.
 - [scripts-mostro](https://github.com/21Mill/scripts-mostro) is a set of management, monitoring and automation scripts for a Mostro node: verified updates and rollbacks, read-only database snapshots, accounting, and Telegram and Nostr bots that publish offers (in Spanish).
 - [Pregonero](https://github.com/MostroP2P/pregonero) publishes the orders of Mostro nodes to Telegram channels and deletes each message when its order is taken, canceled or expired. Channel admins set it up from Telegram with the public bot [@mostropregonerobot](https://t.me/mostropregonerobot), or run their own.
+- [Mostrifier](https://github.com/OrangePanther21/mostrifier) posts the order book of one or more Mostro nodes to WhatsApp groups and Telegram channels, routed by currency, node and side, deletes the messages when orders are taken or expire, and sends a daily summary. It can run on a VPS, Umbrel or StartOS.
 
 ## Statistics and monitoring
 

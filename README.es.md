@@ -67,6 +67,7 @@ Mostro es un protocolo abierto: las órdenes, los intercambios, las disputas y l
 - [mostro-push-server](https://github.com/MostroP2P/mostro-push-server) es el servidor de notificaciones push de la app móvil de Mostro.
 - [scripts-mostro](https://github.com/21Mill/scripts-mostro) es un conjunto de scripts de gestión, monitorización y automatización para un nodo Mostro: actualizaciones verificadas y rollbacks, instantáneas de solo lectura de la base de datos, contabilidad y bots de Telegram y Nostr que publican ofertas.
 - [Pregonero](https://github.com/MostroP2P/pregonero) publica las órdenes de nodos Mostro en canales de Telegram y borra cada mensaje cuando su orden se toma, se cancela o expira. Los administradores de canales lo configuran desde Telegram con el bot público [@mostropregonerobot](https://t.me/mostropregonerobot), o montan el suyo.
+- [Mostrifier](https://github.com/OrangePanther21/mostrifier) publica el libro de órdenes de uno o varios nodos Mostro en grupos de WhatsApp y canales de Telegram, con reglas por moneda, nodo y tipo de orden, borra los mensajes cuando las órdenes se toman o expiran y envía un resumen diario. Funciona en un VPS, Umbrel o StartOS.
 
 ## Estadísticas y monitorización
 
