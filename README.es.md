@@ -44,7 +44,7 @@ Mostro es un protocolo abierto: las órdenes, los intercambios, las disputas y l
 
 ## Clientes
 
-- [Mostro App](https://github.com/MostroP2P/app) es el cliente oficial para Android, Windows, macOS, Linux, iOS y la [web](https://mostro.network/app/), con un núcleo en Rust y una interfaz en Flutter.
+- [Mostro App](https://github.com/MostroP2P/app) es el cliente oficial para Android, Windows, macOS, Linux, iOS y la [web](https://app.mostro.network/), con un núcleo en Rust y una interfaz en Flutter.
 - [mostro-cli](https://github.com/MostroP2P/mostro-cli) es el cliente de línea de comandos, con una interfaz JSON versionada (`--output json`) para usarlo desde otros programas.
 - [Mostrix](https://github.com/MostroP2P/mostrix) es un cliente de terminal (TUI) para Mostro, con un modo de administración para quienes resuelven disputas.
 
