@@ -44,7 +44,7 @@ Mostro is an open protocol: orders, trades, disputes and ratings are Nostr event
 
 ## Clients
 
-- [Mostro App](https://github.com/MostroP2P/app) is the official client for Android, Windows, macOS, Linux, iOS and the [web](https://mostro.network/app/), with a Rust core and a Flutter UI.
+- [Mostro App](https://github.com/MostroP2P/app) is the official client for Android, Windows, macOS, Linux, iOS and the [web](https://app.mostro.network/), with a Rust core and a Flutter UI.
 - [mostro-cli](https://github.com/MostroP2P/mostro-cli) is the command-line client, with a versioned JSON interface (`--output json`) for driving it from programs.
 - [Mostrix](https://github.com/MostroP2P/mostrix) is a terminal (TUI) client for Mostro, with an admin mode for dispute solvers.
 
