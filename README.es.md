@@ -76,6 +76,7 @@ Mostro es un protocolo abierto: las órdenes, los intercambios, las disputas y l
 - [mostro-score](https://github.com/MostroP2P/mostro-score) es una herramienta de línea de comandos que calcula estadísticas de reputación de nodos Mostro a partir de eventos públicos de Nostr; [mostro-score-web](https://github.com/MostroP2P/mostro-score-web) es su versión web.
 - [mstats](https://github.com/MostroP2P/mstats) es una herramienta de línea de comandos de estadísticas de trading que cruza los eventos de comisión de desarrollo (kind 8383) con los de órdenes (kind 38383) para dar cifras globales y por nodo.
 - [tasaK](https://github.com/Forte11Cuba/tasak) calcula la tasa de cambio de una moneda local a partir de las órdenes completadas en uno o varios nodos Mostro, con cada orden verificable en Nostr. La configuración de ejemplo es Kmbalache (CUP 🇨🇺).
+- [Mostro Admin Monitor](https://github.com/mostroeuropa/mostro-admin-monitor) es una herramienta autohospedada de monitorización y contabilidad para operadores de nodos Mostro, con alertas por Telegram, seguimiento de intercambios, monitorización de LND y conciliación de ingresos de Lightning.
 
 ## IA y agentes
 
