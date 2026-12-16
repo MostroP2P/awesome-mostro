@@ -76,6 +76,7 @@ Mostro is an open protocol: orders, trades, disputes and ratings are Nostr event
 - [mostro-score](https://github.com/MostroP2P/mostro-score) is a CLI tool that calculates reputation statistics for Mostro nodes from public Nostr events; [mostro-score-web](https://github.com/MostroP2P/mostro-score-web) is its web version.
 - [mstats](https://github.com/MostroP2P/mstats) is a trading statistics CLI that joins development fee events (kind 8383) with order events (kind 38383) to report global and per-node figures.
 - [tasaK](https://github.com/Forte11Cuba/tasak) calculates the exchange rate of a local currency from completed orders on one or more Mostro nodes, with every order verifiable on Nostr. The example configuration is Kmbalache (CUP 🇨🇺).
+- [Mostro Admin Monitor](https://github.com/mostroeuropa/mostro-admin-monitor) is a self-hosted monitoring and accounting tool for Mostro node operators, with Telegram alerts, trade tracking, LND health monitoring and Lightning revenue reconciliation.
 
 ## AI and agents
 
